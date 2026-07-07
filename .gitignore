@@ -1,0 +1,13 @@
+# SketchUp backup files
+*.skb
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# VS Code
+.vscode/
+
+# Temporary
+*.tmp
+*.log
